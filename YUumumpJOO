@@ -1,0 +1,22 @@
+```python
+import random
+
+# Generate a random number between 1 and 100
+random_number = random.randint(1, 100)
+
+# Generate a random list of 10 numbers
+random_list = [random.randint(1, 100) for _ in range(10)]
+
+# Shuffle the list
+random.shuffle(random_list)
+
+# Print the random number and list
+print("Random number:", random_number)
+print("Random list:", random_list)
+
+# Sort the list in ascending order
+random_list.sort()
+
+# Print the sorted list
+print("Sorted list:", random_list)
+```
